@@ -1,0 +1,285 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #19372e;
+  background: #f4f5ee;
+  line-height: 1.55;
+  color-scheme: light;
+  --green: #194a40;
+}
+.notice-scanner {
+  margin-block: 0.5rem 1.2rem;
+  padding: 0.9rem;
+  border: 1px solid #b9c4b7;
+  background: #f2f5e9;
+}
+.notice-scanner h3 {
+  margin-top: 0;
+}
+.scanner-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+}
+.scanner-preview {
+  width: 100%;
+  max-height: 24rem;
+  object-fit: contain;
+  background: #19372e;
+}
+.scanner-status {
+  margin-bottom: 0;
+}
+.scanner-status:empty {
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.wrap {
+  width: min(49rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+.masthead {
+  background: var(--green);
+  color: #fffdf4;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-block: 1rem;
+  font-weight: 650;
+  font-size: 1.2rem;
+}
+.mark {
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  background: #dfedb8;
+  color: var(--green);
+  border-radius: 0.15rem 0.6rem 0.15rem 0.15rem;
+  font:
+    bold 1.45rem Georgia,
+    serif;
+}
+main {
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  text-wrap: balance;
+  line-height: 1.12;
+}
+h1 {
+  font-size: clamp(2.65rem, 6vw, 4.1rem);
+  margin: 0;
+  letter-spacing: -0.045em;
+}
+.intro {
+  max-width: 55ch;
+  margin: 1rem 0 2rem;
+  font-size: 1.13rem;
+  color: #40554d;
+}
+.sheet {
+  background: #fffefa;
+  border: 1px solid #b9c4b7;
+  border-top: 0.3rem solid var(--green);
+  padding: clamp(1.25rem, 4vw, 2.6rem);
+}
+.source-label {
+  color: #435c4b;
+  font-size: 0.82rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+h2 {
+  font-size: clamp(1.85rem, 4vw, 2.6rem);
+  margin: 0;
+}
+.issuer {
+  margin: 0.6rem 0 1.6rem;
+  color: #506057;
+}
+details {
+  border-top: 1px solid #c8cfc2;
+}
+summary {
+  padding-block: 0.9rem;
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 650;
+}
+summary:hover {
+  text-decoration: underline;
+}
+.notice-text {
+  margin: 0;
+  max-width: 62ch;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  font-size: 1.08rem;
+}
+:focus-visible {
+  outline: 3px solid #a7430f;
+  outline-offset: 3px;
+}
+.skip {
+  position: absolute;
+  inset: 0.5rem auto auto 0.5rem;
+  transform: translateY(-200%);
+  background: white;
+  color: var(--green);
+  padding: 0.6rem 1rem;
+}
+.skip:focus {
+  transform: none;
+}
+.diagnostics {
+  margin-top: 2rem;
+}
+.diagnostics fieldset {
+  margin: 1rem 0;
+  border: 1px solid #b9c4b7;
+}
+.diagnostics label {
+  display: block;
+  padding: 0.35rem;
+}
+.diagnostic-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.diagnostics button {
+  padding: 0.6rem 0.85rem;
+  font: inherit;
+  color: var(--green);
+  background: #fffefa;
+  border: 1px solid #61796b;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+.diagnostics button:disabled {
+  color: #5c635e;
+  background: #e7eae4;
+  cursor: default;
+}
+.diagnostics pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #fffefa;
+  padding: 1rem;
+}
+.diagnostics dd {
+  margin-inline-start: 0;
+  font-weight: 650;
+}
+
+.workspace,
+.tasks {
+  margin-block: 1.5rem;
+  border-radius: 0.35rem;
+}
+main > .sheet {
+  margin-block: 1.5rem;
+}
+.workspace fieldset {
+  border: 0;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  min-width: 0;
+}
+.workspace legend,
+.tasks label,
+.workspace label {
+  display: block;
+  font-weight: 600;
+  margin-block: 0.65rem;
+}
+select,
+input:not([type="checkbox"], [type="radio"]),
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  color: inherit;
+  background: white;
+  border: 1px solid #657d70;
+  border-radius: 0.25rem;
+  font: inherit;
+}
+textarea {
+  min-height: 11rem;
+  resize: vertical;
+}
+button {
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  border: 1px solid #64796b;
+  border-radius: 0.3rem;
+  background: white;
+  color: var(--green);
+  cursor: pointer;
+  margin: 0.25rem 0.4rem 0.25rem 0;
+}
+button:disabled {
+  opacity: 0.64;
+  cursor: default;
+}
+button.primary {
+  background: var(--green);
+  color: white;
+}
+a {
+  color: var(--green);
+  text-underline-offset: 0.16em;
+}
+pre,
+blockquote,
+.tasks li,
+.sheet p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+pre {
+  background: #edf1e9;
+  padding: 1rem;
+}
+blockquote {
+  border-left: 3px solid #789481;
+  margin: 1rem 0;
+  padding-left: 1rem;
+}
+.task-list {
+  padding: 0;
+  list-style: none;
+}
+.task-list li {
+  padding: 0.8rem 0;
+  border-top: 1px solid #ced7cb;
+}
+.task-list small {
+  display: block;
+  color: #43594c;
+}
+input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  vertical-align: middle;
+  margin-right: 0.7rem;
+}
+footer {
+  color: #4f6257;
+  margin-block: 2rem;
+}

@@ -1,0 +1,12 @@
+# Three-minute demo · fictional data only
+
+| Time      | Screen and narration                                                                                                                                                                                                                                                                |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0:00–0:25 | Show the renewal notice. “One form is due on 15 March. Proof of address applies only if the address changed. Someone reading quickly could miss that distinction.”                                                                                                                  |
+| 0:25–0:55 | Open private intake. Explain that private text can only use the device model. Show readiness. If available, prepare and run the fictional notice. Show the actual source and latency. If blocked, show the real state and continue manually.                                        |
+| 0:55–1:30 | Return to the bundled renewal, open the exact cloud preview, point out the model, instructions and fixed notice. In an attested environment, approve once. Show the resulting SDK source. Demonstrate native fallback only on an actual unsupported environment after verification. |
+| 1:30–2:10 | On a real generated result, compare an action, date and condition to the quote before confirmation. If generation is blocked, show the original and manually enter “Return the renewal form.” Identify the task as manual.                                                          |
+| 2:10–2:42 | Tick the task, undo it, edit its wording, save explicitly, and reload offline after the shell is ready. Clear the saved checklist.                                                                                                                                                  |
+| 2:42–3:00 | “The same checklist is available across devices. Each household controls what is processed and saved.” Show the verification status and outstanding live tests.                                                                                                                     |
+
+Record only observed behavior. Close DevTools before recording, keep credentials and debug tokens out of footage, and omit real personal correspondence.
